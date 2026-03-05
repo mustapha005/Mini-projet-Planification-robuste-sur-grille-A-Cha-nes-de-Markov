@@ -1,11 +1,11 @@
-# 🗺️ Planification robuste sur grille — A* + Chaînes de Markov
+#  Planification robuste sur grille — A* + Chaînes de Markov
 
 > **Mini-Projet Intelligence Artificielle — Mars 2026**  
 > Planification heuristique + Modélisation stochastique sur grille 2D
 
 ---
 
-## 📌 Description
+##  Description
 
 Ce projet implémente un système de **planification robuste sur grille 2D** en deux étapes :
 
@@ -14,7 +14,7 @@ Ce projet implémente un système de **planification robuste sur grille 2D** en 
 
 ---
 
-## 🗂️ Structure du projet
+##  Structure du projet
 
 ```
 ├── astar.py               # Algorithmes : UCS, Greedy, A*, Weighted A*
@@ -26,7 +26,7 @@ Ce projet implémente un système de **planification robuste sur grille 2D** en 
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ```bash
 pip install numpy matplotlib scipy
@@ -35,7 +35,7 @@ jupyter notebook notebook_projet.ipynb
 
 ---
 
-## 📐 Modélisation mathématique
+##  Modélisation mathématique
 
 ### Fonction d'évaluation A*
 | Algorithme | f(n) |
@@ -57,7 +57,7 @@ N = (I − Q)⁻¹    →   B = N·R   (proba absorption)   →   t = N·1  (tem
 
 ---
 
-## 🧪 Expériences
+##  Expériences
 
 ### E1 — UCS / Greedy / A* sur 3 grilles
 
