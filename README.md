@@ -87,9 +87,3 @@ P, state_list, state_index = build_markov_matrix(grid, policy, path, epsilon=0.1
 results = simulate_trajectories(P, state_index, start, n_traj=5000)
 print(f"P(GOAL) = {results['reach_goal']:.3f}")
 ```
-
-## 📚 Références
-
-- Russell & Norvig (2020). *Artificial Intelligence: A Modern Approach*, 4e éd.
-- Hart, Nilsson & Raphael (1968). A* original paper.
-- Puterman (1994). *Markov Decision Processes*.
