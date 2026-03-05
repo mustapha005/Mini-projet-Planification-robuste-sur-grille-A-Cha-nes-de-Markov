@@ -182,11 +182,3 @@ print(f"P(GOAL) = {results['reach']:.3f}  |  E[T] = {results['mean_t']:.1f} éta
 | 5 | Calcul matriciel P^n et simulation Monte-Carlo sont parfaitement concordants |
 | 6 | L'analyse d'absorption révèle la fragilité accrue avec des zones FAIL |
 
----
-
-## 📚 Références
-
-- Russell & Norvig (2020). *Artificial Intelligence: A Modern Approach*, 4e éd.
-- Hart, Nilsson & Raphael (1968). *A Formal Basis for the Heuristic Determination of Minimum Cost Paths.*
-- Puterman (1994). *Markov Decision Processes.*
-- Likhachev et al. (2003). *ARA\*: Anytime A\* with Provable Bounds on Sub-Optimality.*
